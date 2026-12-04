@@ -28,3 +28,6 @@ with Meital Peleg Mizrachi and Naasey Kanko Arthur
 
 **Building Purchasing Relationships: Buyer Entry and Farmer Welfare in Côte d'Ivoire**  
 with Ahmed Mushfiq Mobarak and Marie-Rose Tonguino
+
+**Can AI Help Doctors and Patients with Cardiovascular Health Management? A Randomized Clinical Trial in Uzbekistan**
+with Ahmed Mushfiq Mobarak
